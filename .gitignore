@@ -1,0 +1,19 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Build output
+dist/
