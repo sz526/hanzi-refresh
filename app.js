@@ -3,14 +3,6 @@ let score = 0;
 const lesson = {
     title: "放假了",
 
-/*     characters: [
-        "帮",
-        "点",
-        "务",
-        "活",
-        "快",
-        "乐",   
-    ], */
    questions: [
         {
             char: "帮",
@@ -28,19 +20,6 @@ const lesson = {
 const container =
     document.getElementById("characters");
 
-/* lesson.characters.forEach(char => {
-
-    const div =
-        document.createElement("div");
-
-    div.className = "char";
-
-    div.textContent = char;
-
-    container.appendChild(div);
-
-});
-*/
 lesson.questions.forEach(question => {
 
     const div =
@@ -59,35 +38,6 @@ const startBtn =
 
 startBtn.addEventListener("click", startQuiz);
 
-/* function startQuiz() {
-
-    const quizContainer =
-        document.getElementById("quiz-container");
-
-    quizContainer.innerHTML = `
-        <h2>帮</h2>
-
-        <button>bāng</button>
-        <button>diǎn</button>
-        <button>huó</button>
-        <button>kuài</button>
-    `; */
-    //function startQuiz() {
-    /* function renderQuestion() {
-    const question =
-        lesson.questions[currentQuestionIndex];
-
-    const quizContainer =
-        document.getElementById("quiz-container");
-
-    quizContainer.innerHTML = `
-        <h2>${question.char}</h2>
-
-        ${question.options.map(option => `
-           <button onclick="nextQuestion()">${option}</button>
-        `).join("")}
-    `;
-} */
 function renderQuestion() {
 
     const question = lesson.questions[currentQuestionIndex];
